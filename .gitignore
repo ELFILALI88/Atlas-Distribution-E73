@@ -1,0 +1,9 @@
+.env
+__pycache__/
+*.csv
+rapport_sante.md
+venv/
+# Sensitive API data
+planb/*token*.json
+planb/*login*.json
+postman/
